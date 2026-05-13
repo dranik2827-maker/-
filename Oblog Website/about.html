@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Обо мне — Elena Photo</title>
+    
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/about.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav">
+            <div class="logo">
+                <a href="index.html">ФотОблоГраф</a>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="portfolio.html">Портфолио</a></li>
+                <li><a href="about.html" class="active">Обо мне</a></li>
+                <li><a href="gear.html">Оборудование</a></li>
+                <li><a href="pricing.html">Прайс</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="about-hero">
+            <div class="about-container">
+                <div class="about-image">
+                    <div class="image-frame">
+                        <img src="images/about/me.jpg" alt="Илья — фотограф">
+                    </div>
+                </div>
+                <div class="about-content">
+                    <span class="about-tag">Немного обо мне</span>
+                    <h1>Я Илья,<br>фотограф с любовью к деталям</h1>
+                    <p>Фотография для меня — это не просто работа. Это способ остановить время, поймать эмоцию и сохранить её навсегда. Я верю, что в каждом человеке есть своя уникальная красота, и моя задача — помочь её увидеть.</p>
+                    <p>Мой стиль — это естественность, мягкий свет и искренние эмоции. На съемках я создаю атмосферу, в которой вы чувствуете себя комфортно и расслабленно, позволяя мне поймать самые живые и настоящие моменты.</p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <div class="stat-number">7+</div>
+                            <div class="stat-label">лет в фотографии</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number">300+</div>
+                            <div class="stat-label">счастливых историй</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number">50+</div>
+                            <div class="stat-label">выездных съемок</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+<section class="reviews-section">
+    <div class="section-header">
+        <h2>Что говорят клиенты</h2>
+    </div>
+    <div class="reviews-grid">
+        <div class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <p>"Илья — профессионал с большой буквы! Фото получились невероятно живыми."</p>
+            <div class="review-author">— Екатерина</div>
+        </div>
+        <div class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <p>"Спасибо за тёплую атмосферу на съёмке! Дети до сих пор вспоминают."</p>
+            <div class="review-author">— Михаил и семья</div>
+        </div>
+        <div class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <p>"Лучший фотограф в городе! Всё быстро, красиво и душевно."</p>
+            <div class="review-author">— Алина</div>
+        </div>
+    </div>
+</section>
+
+
+
+
+
+
+
+
+
+
+
+    <footer class="footer">
+        <p>ФотОблоГраф — фотографии, согревающие сердце</p>
+        <p style="margin-top: 1rem; font-size: 0.9rem;">© 2026 Все права защищены</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
+
+<button id="scrollTop" class="scroll-top" aria-label="Наверх">↑</button>
+
+<style>
+.scroll-top {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    width: 50px;
+    height: 50px;
+    background: #d4a373;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+    opacity: 0;
+    transition: opacity 0.3s;
+    font-size: 24px;
+    z-index: 999;
+}
+.scroll-top.visible {
+    opacity: 1;
+}
+</style>
+
+<script>
+window.addEventListener('scroll', function() {
+    const btn = document.getElementById('scrollTop');
+    btn.classList.toggle('visible', window.scrollY > 300);
+});
+document.getElementById('scrollTop').addEventListener('click', () => {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+});
+</script>

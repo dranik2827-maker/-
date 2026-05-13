@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elena Photo — Уютные истории в кадре</title>
+    
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/index.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav">
+            <div class="logo">
+                <a href="index.html">ФотОблоГраф</a>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="active">Главная</a></li>
+                <li><a href="portfolio.html">Портфолио</a></li>
+                <li><a href="about.html">Обо мне</a></li>
+                <li><a href="gear.html">Оборудование</a></li>
+                <li><a href="pricing.html">Прайс</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Герой секция -->
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Истории, <span class="highlight">согретые теплом</span></h1>
+                <p>Фотография — это не просто снимок. Это момент, эмоция, история, которую вы будете переживать снова и снова.</p>
+                <div class="hero-buttons">
+                    <a href="portfolio.html" class="btn">Смотреть работы</a>
+                    <a href="pricing.html" class="btn">Выбрать тариф</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="image-placeholder">
+                    <img src="images/hero.jpg" alt="Фотограф за работой">
+                </div>
+            </div>
+        </section>
+
+        <!-- Услуги секция -->
+        <section class="services">
+            <div class="section-header">
+                <span class="section-tag">Что я предлагаю</span>
+                <h2>Создаю уютные и живые<br>фотографии для вас</h2>
+                <p>Каждая съемка — это маленькое приключение, где мы вместе создаем красоту</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">📸</div>
+                    <h3>Портретная съемка</h3>
+                    <p>Индивидуальные и семейные портреты в естественном стиле</p>
+                    <a href="pricing.html" class="service-link">Узнать подробнее →</a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">💑</div>
+                    <h3>Love Story</h3>
+                    <p>Романтические истории для двоих в самых красивых местах</p>
+                    <a href="pricing.html" class="service-link">Узнать подробнее →</a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🎉</div>
+                    <h3>Семейная съемка</h3>
+                    <p>Теплые и искренние моменты с самыми близкими людьми</p>
+                    <a href="pricing.html" class="service-link">Узнать подробнее →</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Цитата/Отзыв -->
+        <section class="testimonial">
+            <div class="testimonial-content">
+                <p class="quote">“Илья — настоящий волшебник! Он смог поймать самые теплые моменты нашей семьи. Фотографии получились невероятно живыми и уютными.”</p>
+                <p class="author">— Анна и Дмитрий</p>
+            </div>
+        </section>
+
+    <footer class="footer">
+        <p>ФотОблоГраф — фотографии, согревающие сердце</p>
+        <p style="margin-top: 1rem; font-size: 0.9rem;">© 2026 Все права защищены</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
+
+
+<button id="scrollTop" class="scroll-top" aria-label="Наверх">↑</button>
+
+<style>
+.scroll-top {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    width: 50px;
+    height: 50px;
+    background: #d4a373;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+    opacity: 0;
+    transition: opacity 0.3s;
+    font-size: 24px;
+    z-index: 999;
+}
+.scroll-top.visible {
+    opacity: 1;
+}
+</style>
+
+<script>
+window.addEventListener('scroll', function() {
+    const btn = document.getElementById('scrollTop');
+    btn.classList.toggle('visible', window.scrollY > 300);
+});
+document.getElementById('scrollTop').addEventListener('click', () => {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+});
+</script>
+
+
+
+
+
+
+

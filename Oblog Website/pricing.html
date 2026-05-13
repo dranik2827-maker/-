@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Прайс — Elena Photo</title>
+    
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/pricing.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav">
+            <div class="logo">
+                <a href="index.html">ФотОблоГраф</a>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="portfolio.html">Портфолио</a></li>
+                <li><a href="about.html">Обо мне</a></li>
+                <li><a href="gear.html">Оборудование</a></li>
+                <li><a href="pricing.html" class="active">Прайс</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="pricing-hero">
+            <h1>Выберите свой формат</h1>
+            <p>Стоимость зависит от сложности, времени и места съемки</p>
+        </section>
+
+        <section class="pricing-cards">
+            <div class="pricing-card">
+                <h3>Портретная съемка</h3>
+                <div class="price">3 500 ₽</div>
+                <ul>
+                    <li>✓ 1–1.5 часа съемки</li>
+                    <li>✓ 40+ обработанных фото</li>
+                    <li>✓ Помощь с позированием</li>
+                    <li>✓ Все исходники в подарок</li>
+                </ul>
+                <a href="#" class="btn">Выбрать</a>
+            </div>
+
+            <div class="pricing-card featured">
+                <div class="badge">Популярный</div>
+                <h3>Love Story</h3>
+                <div class="price">7 500 ₽</div>
+                <ul>
+                    <li>✓ 2–2.5 часа съемки</li>
+                    <li>✓ 80+ обработанных фото</li>
+                    <li>✓ 2–3 локации на выбор</li>
+                    <li>✓ Помощь с образами</li>
+                </ul>
+                <a href="#" class="btn">Выбрать</a>
+            </div>
+
+            <div class="pricing-card">
+                <h3>Свадебная съемка</h3>
+                <div class="price">18 000 ₽</div>
+                <ul>
+                    <li>✓ Полный день (8+ часов)</li>
+                    <li>✓ 150+ обработанных фото</li>
+                    <li>✓ Свадебный альбом в подарок</li>
+                    <li>✓ Предварительная встреча</li>
+                </ul>
+                <a href="#" class="btn">Выбрать</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>ФотОблоГраф — фотографии, согревающие сердце</p>
+        <p style="margin-top: 1rem; font-size: 0.9rem;">© 2026 Все права защищены</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
+
+<button id="scrollTop" class="scroll-top" aria-label="Наверх">↑</button>
+
+<style>
+.scroll-top {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    width: 50px;
+    height: 50px;
+    background: #d4a373;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+    opacity: 0;
+    transition: opacity 0.3s;
+    font-size: 24px;
+    z-index: 999;
+}
+.scroll-top.visible {
+    opacity: 1;
+}
+</style>
+
+<script>
+window.addEventListener('scroll', function() {
+    const btn = document.getElementById('scrollTop');
+    btn.classList.toggle('visible', window.scrollY > 300);
+});
+document.getElementById('scrollTop').addEventListener('click', () => {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+});
+</script>

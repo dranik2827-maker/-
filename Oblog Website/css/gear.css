@@ -1,0 +1,78 @@
+/* Стили страницы оборудования */
+
+.gear-hero {
+    text-align: center;
+    padding: 5rem 2rem 3rem;
+    background: linear-gradient(135deg, #FFFCF8 0%, #F9F5F0 100%);
+}
+
+.gear-hero h1 {
+    font-size: 3rem;
+    font-weight: 600;
+    color: #2C2C2C;
+    margin-bottom: 1rem;
+}
+
+.gear-hero p {
+    font-size: 1.2rem;
+    color: #7F6B5E;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.gear-grid {
+    max-width: 1280px;
+    margin: 4rem auto;
+    padding: 0 2rem;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 2.5rem;
+}
+
+.gear-card {
+    background: white;
+    border-radius: 28px;
+    padding: 2.5rem;
+    text-align: center;
+    transition: all 0.3s;
+    border: 1px solid rgba(193, 123, 76, 0.15);
+}
+
+.gear-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px rgba(193, 123, 76, 0.1);
+}
+
+.gear-icon {
+    font-size: 3.5rem;
+    margin-bottom: 1.2rem;
+}
+
+.gear-card h3 {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: #2C2C2C;
+    margin-bottom: 0.8rem;
+}
+
+.gear-name {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #C17B4C;
+    margin-bottom: 1rem;
+}
+
+.gear-card p {
+    color: #7F6B5E;
+    line-height: 1.6;
+}
+@media (max-width: 768px) {
+    .gear-hero h1 {
+        font-size: 2rem;
+    }
+    
+    .gear-card {
+        padding: 2rem;
+    }
+}
+

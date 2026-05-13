@@ -1,0 +1,116 @@
+/* Стили страницы прайса */
+
+.pricing-hero {
+    text-align: center;
+    padding: 5rem 2rem 3rem;
+    background: linear-gradient(135deg, #FFFCF8 0%, #F9F5F0 100%);
+}
+
+.pricing-hero h1 {
+    font-size: 3rem;
+    font-weight: 600;
+    color: #2C2C2C;
+    margin-bottom: 1rem;
+}
+
+.pricing-hero p {
+    font-size: 1.2rem;
+    color: #7F6B5E;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.pricing-cards {
+    max-width: 1280px;
+    margin: 4rem auto;
+    padding: 0 2rem;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 2.5rem;
+}
+
+.pricing-card {
+    background: white;
+    border-radius: 28px;
+    padding: 2.5rem;
+    text-align: center;
+    transition: all 0.3s;
+    border: 1px solid rgba(193, 123, 76, 0.15);
+    position: relative;
+}
+
+.pricing-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px rgba(193, 123, 76, 0.1);
+    border-color: rgba(193, 123, 76, 0.3);
+}
+
+.pricing-card.featured {
+    border: 2px solid #C17B4C;
+    background: linear-gradient(135deg, #FFFFFF 0%, #FEFAF5 100%);
+}
+
+.pricing-card h3 {
+    font-size: 1.8rem;
+    font-weight: 600;
+    color: #2C2C2C;
+    margin-bottom: 1rem;
+}
+
+.price {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #C17B4C;
+    margin: 1.5rem 0;
+}
+
+.pricing-card ul {
+    list-style: none;
+    margin: 2rem 0;
+    text-align: left;
+}
+
+.pricing-card li {
+    padding: 0.6rem 0;
+    color: #7F6B5E;
+    font-size: 0.95rem;
+}
+
+.pricing-card .btn {
+    width: 100%;
+    background-color: #C17B4C;
+}
+
+.pricing-card .btn:hover {
+    background-color: #4A6A5E;
+}
+
+.badge {
+    position: absolute;
+    top: -12px;
+    right: 24px;
+    background-color: #C17B4C;
+    color: white;
+    padding: 4px 16px;
+    border-radius: 30px;
+    font-size: 0.8rem;
+    font-weight: 500;
+}
+
+@media (max-width: 768px) {
+    .pricing-hero h1 {
+        font-size: 2rem;
+    }
+    
+    .pricing-card {
+        padding: 2rem;
+    }
+    
+    .pricing-card h3 {
+        font-size: 1.5rem;
+    }
+    
+    .price {
+        font-size: 2rem;
+    }
+}
